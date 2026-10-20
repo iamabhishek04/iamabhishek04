@@ -92,7 +92,7 @@ Computer vision app that identifies cattle breeds in real time, with muzzle biom
 ![TFLite](https://img.shields.io/badge/TensorFlow_Lite-39FF14?style=flat-square&labelColor=0D0221)
 ![OpenCV](https://img.shields.io/badge/OpenCV-FF00E6?style=flat-square&labelColor=0D0221)
 
-[🔗 View Repository](https://github.com/iamabhishek04/Bovine-Scan)
+[🔗 View Repository](https://github.com/eswarb-dev/Cattle-Breed-Classification)
 
 </td>
 <td width="33%" valign="top">
