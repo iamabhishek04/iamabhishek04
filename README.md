@@ -1,7 +1,7 @@
 <!-- Banner -->
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abhishek%20A&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20ML%20%7C%20Computer%20Vision%20%7C%20IoT&descAlignY=58&descSize=18" width="100%" alt="Banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Abhishek A banner"/>
  
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Computer+Vision+%26+Machine+Learning;IoT+%2B+AI+for+real-world+problems;Always+learning%2C+always+building" alt="Typing SVG" />
@@ -105,7 +105,7 @@ I build AI-powered applications using **YOLO, TensorFlow Lite, OpenCV and Scikit
  
 ### 🤝 Open to collaborating on AI, Computer Vision and IoT projects
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="./assets/footer.svg" width="100%" alt="Footer"/>
  
 </div>
  
