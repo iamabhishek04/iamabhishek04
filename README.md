@@ -3,9 +3,7 @@
  
 <img src="./assets/banner.svg" width="100%" alt="Abhishek A banner"/>
  
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Computer+Vision+%26+Machine+Learning;IoT+%2B+AI+for+real-world+problems;Always+learning%2C+always+building" alt="Typing SVG" />
-</a>
+<img src="./assets/typing.svg" width="100%" alt="Building AI-powered applications"/>
  
 <br/>
  
@@ -88,12 +86,9 @@ I build AI-powered applications using **YOLO, TensorFlow Lite, OpenCV and Scikit
  
 ---
  
-## 📊 GitHub Stats
+## 📊 GitHub Activity
  
 <div align="center">
- 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=iamabhishek04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamabhishek04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
  
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamabhishek04&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
  
