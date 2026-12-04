@@ -2,9 +2,7 @@
 <div align="center">
  
 <img src="./assets/banner.svg" width="100%" alt="Abhishek A banner"/>
- 
-<img src="./assets/typing.svg" width="100%" alt="Building AI-powered applications"/>
- 
+  
 <br/>
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-a-76ba19358)
